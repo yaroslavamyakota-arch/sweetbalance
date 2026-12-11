@@ -1,0 +1,203 @@
+{
+  "license": "Pexels License — free to use; review current terms at https://www.pexels.com/license/",
+  "downloadedAt": "2026-12-11T21:01:51.257Z",
+  "photos": [
+    {
+      "slug": "recipe-01",
+      "title": "Чизкейк с ягодами без выпечки",
+      "photographer": "Nano Erdozain",
+      "source": "https://www.pexels.com/photo/close-up-of-a-slice-of-cheesecake-with-jelly-and-fruit-on-top-19202785/",
+      "localPath": "/images/recipes/recipe-01.jpg"
+    },
+    {
+      "slug": "recipe-02",
+      "title": "Шоколадные маффины с кабачком",
+      "photographer": "Melike",
+      "source": "https://www.pexels.com/photo/delicious-chocolate-chip-muffins-freshly-baked-36522228/",
+      "localPath": "/images/recipes/recipe-02.jpg"
+    },
+    {
+      "slug": "recipe-03",
+      "title": "Творожное суфле с ванилью",
+      "photographer": "Asya Vlasova",
+      "source": "https://www.pexels.com/photo/curd-souffle-in-white-ramekin-6732303/",
+      "localPath": "/images/recipes/recipe-03.jpg"
+    },
+    {
+      "slug": "recipe-04",
+      "title": "Миндальное печенье",
+      "photographer": "Ashwin Kumar",
+      "source": "https://www.pexels.com/photo/delicious-almond-cookies-on-stylish-plate-33756109/",
+      "localPath": "/images/recipes/recipe-04.jpg"
+    },
+    {
+      "slug": "recipe-05",
+      "title": "Яблочный крамбл с корицей",
+      "photographer": "Valeria Boltneva",
+      "source": "https://www.pexels.com/photo/closeup-of-an-apple-crumble-on-a-plate-9266852/",
+      "localPath": "/images/recipes/recipe-05.jpg"
+    },
+    {
+      "slug": "recipe-06",
+      "title": "Панна-котта на йогурте",
+      "photographer": "Samed Bayrak",
+      "source": "https://www.pexels.com/photo/close-up-photograph-of-a-panna-cotta-in-a-glass-11512101/",
+      "localPath": "/images/recipes/recipe-06.jpg"
+    },
+    {
+      "slug": "recipe-07",
+      "title": "Морковный кекс с грецким орехом",
+      "photographer": "Regina Ferraz",
+      "source": "https://www.pexels.com/photo/close-up-photo-of-homemade-carrot-cake-6133476/",
+      "localPath": "/images/recipes/recipe-07.jpg"
+    },
+    {
+      "slug": "recipe-08",
+      "title": "Шоколадный мусс из авокадо",
+      "photographer": "Eva Bronzini",
+      "source": "https://www.pexels.com/photo/chocolate-mousse-in-tall-glass-6261274/",
+      "localPath": "/images/recipes/recipe-08.jpg"
+    },
+    {
+      "slug": "recipe-09",
+      "title": "Лимонный тарт с миндальной основой",
+      "photographer": "Geraud Pfeiffer",
+      "source": "https://www.pexels.com/photo/tart-with-meringue-on-plates-near-lemons-on-table-6606003/",
+      "localPath": "/images/recipes/recipe-09.jpg"
+    },
+    {
+      "slug": "recipe-10",
+      "title": "Запеканка с грушей",
+      "photographer": "Mateusz Feliksik",
+      "source": "https://www.pexels.com/photo/baked-pear-on-a-glass-container-8024004/",
+      "localPath": "/images/recipes/recipe-10.jpg"
+    },
+    {
+      "slug": "recipe-11",
+      "title": "Кокосовые конфеты с какао",
+      "photographer": "Roman Odintsov",
+      "source": "https://www.pexels.com/photo/chocolate-balls-coated-with-cocoa-powder-and-coconut-5150163/",
+      "localPath": "/images/recipes/recipe-11.jpg"
+    },
+    {
+      "slug": "recipe-12",
+      "title": "Банановый хлеб с орехами",
+      "photographer": "alleksana",
+      "source": "https://www.pexels.com/photo/banana-bread-and-bananas-on-white-cloth-4114145/",
+      "localPath": "/images/recipes/recipe-12.jpg"
+    },
+    {
+      "slug": "recipe-13",
+      "title": "Клубничное мороженое из йогурта",
+      "photographer": "Roman Odintsov",
+      "source": "https://www.pexels.com/photo/close-up-of-ice-cream-with-strawberries-6534445/",
+      "localPath": "/images/recipes/recipe-13.jpg"
+    },
+    {
+      "slug": "recipe-14",
+      "title": "Овсяное печенье с семенами",
+      "photographer": "Julia Filirovska",
+      "source": "https://www.pexels.com/photo/delicious-cookies-with-sesame-seeds-and-almonds-7138904/",
+      "localPath": "/images/recipes/recipe-14.jpg"
+    },
+    {
+      "slug": "recipe-15",
+      "title": "Творожные пончики в духовке",
+      "photographer": "Clément Proust",
+      "source": "https://www.pexels.com/photo/freshly-baked-donuts-on-tray-in-bakery-34085124/",
+      "localPath": "/images/recipes/recipe-15.jpg"
+    },
+    {
+      "slug": "recipe-16",
+      "title": "Малиновый чиа-пудинг",
+      "photographer": "Eiliv Aceron",
+      "source": "https://www.pexels.com/photo/raspberry-juice-with-chia-seeds-on-a-clear-glass-6896515/",
+      "localPath": "/images/recipes/recipe-16.jpg"
+    },
+    {
+      "slug": "recipe-17",
+      "title": "Гречневые вафли с творогом",
+      "photographer": "Olga Lioncat",
+      "source": "https://www.pexels.com/photo/delicious-sweet-waffles-on-plate-7245471/",
+      "localPath": "/images/recipes/recipe-17.jpg"
+    },
+    {
+      "slug": "recipe-18",
+      "title": "Какао-кекс в кружке",
+      "photographer": "Sena",
+      "source": "https://www.pexels.com/photo/brown-cake-on-blue-and-white-floral-cup-9988830/",
+      "localPath": "/images/recipes/recipe-18.jpg"
+    },
+    {
+      "slug": "recipe-19",
+      "title": "Абрикосовый творожный пирог",
+      "photographer": "Cats Coming",
+      "source": "https://www.pexels.com/photo/baked-pie-on-ceramic-plate-2035731/",
+      "localPath": "/images/recipes/recipe-19.jpg"
+    },
+    {
+      "slug": "recipe-20",
+      "title": "Шоколадные трюфели с фундуком",
+      "photographer": "Electra Studio",
+      "source": "https://www.pexels.com/photo/delicious-hazelnut-chocolate-truffle-bites-30910195/",
+      "localPath": "/images/recipes/recipe-20.jpg"
+    },
+    {
+      "slug": "recipe-21",
+      "title": "Тыквенный чизкейк",
+      "photographer": "Katrin Bolovtsova",
+      "source": "https://www.pexels.com/photo/a-close-up-shot-of-a-pumpkin-pie-5662097/",
+      "localPath": "/images/recipes/recipe-21.jpg"
+    },
+    {
+      "slug": "recipe-22",
+      "title": "Черничный йогуртовый десерт",
+      "photographer": "Karen Laårk Boshoff",
+      "source": "https://www.pexels.com/photo/close-up-photo-of-a-dessert-9888040/",
+      "localPath": "/images/recipes/recipe-22.jpg"
+    },
+    {
+      "slug": "recipe-23",
+      "title": "Рисовый пудинг с корицей",
+      "photographer": "Hilal Bülbül",
+      "source": "https://www.pexels.com/photo/bowls-of-baked-turkish-rice-pudding-with-powdered-hazelnuts-8053828/",
+      "localPath": "/images/recipes/recipe-23.jpg"
+    },
+    {
+      "slug": "recipe-24",
+      "title": "Грушевые маффины с имбирём",
+      "photographer": "alleksana",
+      "source": "https://www.pexels.com/photo/close-up-photo-of-berry-muffin-4051592/",
+      "localPath": "/images/recipes/recipe-24.jpg"
+    },
+    {
+      "slug": "recipe-25",
+      "title": "Лимонное творожное печенье",
+      "photographer": "Nur Tok",
+      "source": "https://www.pexels.com/photo/lemon-cookies-and-fresh-lemons-on-wooden-tray-29611021/",
+      "localPath": "/images/recipes/recipe-25.jpg"
+    },
+    {
+      "slug": "recipe-26",
+      "title": "Какао-пудинг с тофу",
+      "photographer": "Ioana Motoc",
+      "source": "https://www.pexels.com/photo/ice-cream-in-glass-14056735/",
+      "localPath": "/images/recipes/recipe-26.jpg"
+    },
+    {
+      "slug": "recipe-27",
+      "title": "Сливовый пирог с овсяной крошкой",
+      "photographer": "Veronika Benz",
+      "source": "https://www.pexels.com/photo/delicious-plum-crumble-cake-on-white-plate-40341861/",
+      "localPath": "/images/recipes/recipe-27.jpg"
+    },
+    {
+      "slug": "recipe-28",
+      "title": "Морковно-апельсиновые шарики",
+      "photographer": "Milan",
+      "source": "https://www.pexels.com/photo/brown-energy-balls-on-plate-for-dessert-4637456/",
+      "localPath": "/images/recipes/recipe-28.jpg"
+    }
+  ],
+  "failed": []
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Иллюстрация рецепта: Сливовый пирог с овсяной крошкой">
+ <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F2E6C9"/><stop offset="1" stop-color="#fffaf3"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#A77B36" flood-opacity=".18"/></filter></defs>
+ <rect width="640" height="420" rx="28" fill="url(#g)"/><circle cx="510" cy="82" r="72" fill="#ffffff" opacity=".38"/><circle cx="105" cy="330" r="90" fill="#ffffff" opacity=".28"/>
+ <ellipse cx="320" cy="320" rx="185" ry="34" fill="#A77B36" opacity=".12"/>
+ <g filter="url(#s)"><ellipse cx="320" cy="265" rx="174" ry="88" fill="#fffdf9"/><ellipse cx="320" cy="252" rx="150" ry="68" fill="#A77B36" opacity=".22"/><ellipse cx="320" cy="242" rx="126" ry="53" fill="#fff7e9"/>
+ <path d="M205 245 Q225 165 320 166 Q415 165 435 245 Q420 292 320 295 Q220 292 205 245Z" fill="#A77B36" opacity=".76"/><ellipse cx="320" cy="208" rx="103" ry="36" fill="#fff2db" opacity=".94"/>
+ <circle cx="270" cy="205" r="13" fill="#bd4961"/><circle cx="320" cy="194" r="15" fill="#7b9b55"/><circle cx="365" cy="213" r="12" fill="#bd4961"/><path d="M282 230 Q320 246 357 228" fill="none" stroke="#A77B36" stroke-width="7" stroke-linecap="round" opacity=".55"/></g>
+ <text x="320" y="105" text-anchor="middle" font-size="62">🍑</text><text x="320" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#A77B36">Пироги</text></svg>

@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: sweetbalance
+      POSTGRES_USER: sweetbalance
+      POSTGRES_PASSWORD: sweetbalance_dev
+    ports:
+      - "5433:5432"
+    volumes:
+      - sweetbalance_data:/var/lib/postgresql/data
+      - ./server/db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./server/db/seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sweetbalance -d sweetbalance"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  sweetbalance_data:
